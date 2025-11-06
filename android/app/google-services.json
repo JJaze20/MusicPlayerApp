@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "207567505797",
+    "project_id": "music-player-f8a4f",
+    "storage_bucket": "music-player-f8a4f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:207567505797:android:d86b684779a06eaa0e5cec",
+        "android_client_info": {
+          "package_name": "com.example.musicplayer3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAm3kWzj4sc64d7e4qgt2IRxvi5UqAYpdE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
